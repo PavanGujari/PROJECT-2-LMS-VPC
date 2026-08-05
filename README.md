@@ -368,7 +368,7 @@ Home Page
 ![Home Page]("C:\Users\asus\Downloads\project-2 ss\project2 -lms running.png")
 
 Login Page
-![Login Page](screenshots/login-page.png)
+![Login Page](lms/screenshots/project2 -lms running.png)
 
 User Dashboard
 ![Dashboard](screenshots/dashboard.png)
