@@ -357,7 +357,7 @@ File Storage:
 Monitoring:
 - CloudWatch logging integration
 - Application performance metrics
-- Error tracking and alerting
+- Error tracking and alerti
 
 
 ## Screenshots
