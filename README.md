@@ -364,9 +364,6 @@ Monitoring:
 
 Application Interface:
 
-Home Page
-![Home Page](screenshots/ec2-instance.png)
-
 Login Page
 ![Login Page](screenshots/project2%20-lms%20running.png)
 
