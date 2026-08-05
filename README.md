@@ -382,7 +382,7 @@ Add Course Form
 Docker Implementation:
 
 Docker Image Build
-![Docker Image](screenshots/docker-image.png)
+![Docker Image](screenshots/docker-images.png)
 
 Running Containers
 ![Docker Containers](screenshots/docker-ps.png)
@@ -393,16 +393,16 @@ Custom VPC Configuration
 ![VPC](screenshots/vpc.png)
 
 Public Subnets
-![Subnets](screenshots/subnets.png)
+![Subnets](screenshots/subnets%20pic%20.png)
 
 Internet Gateway
-![IGW](screenshots/internet-gateway.png)
+![IGW](screenshots/internet-gatway%20-.png)
 
 Route Table
 ![Route Table](screenshots/route-table.png)
 
 Security Groups
-![Security Group](screenshots/security-group.png)
+![Security Group](screenshots/security-groups%20.png)
 
 EC2 Instance
 ![EC2](screenshots/ec2-instance.png)
@@ -413,7 +413,7 @@ Application on EC2
 AWS Services:
 
 S3 Bucket
-![S3 Bucket](screenshots/aws%20s3%20ls.png)
+![S3 Bucket](screenshots/bucket-pic.png)
 
 Lambda Function
 ![Lambda](screenshots/lamda-code-deployed.png)
