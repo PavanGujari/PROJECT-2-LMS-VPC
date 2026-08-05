@@ -365,10 +365,10 @@ Monitoring:
 Application Interface:
 
 Home Page
-![Home Page]("C:\Users\asus\Downloads\project-2 ss\project2 -lms running.png")
+![Home Page](screenshots/ec2-instance.png)
 
 Login Page
-![Login Page](lms/screenshots/project2 -lms running.png)
+![Login Page](screenshots/project2%20-lms%20running.png)
 
 User Dashboard
 ![Dashboard](screenshots/dashboard.png)
@@ -385,7 +385,7 @@ Docker Image Build
 ![Docker Image](screenshots/docker-image.png)
 
 Running Containers
-![Docker Containers](screenshots/docker-container.png)
+![Docker Containers](screenshots/docker-ps.png)
 
 AWS Infrastructure:
 
@@ -408,18 +408,18 @@ EC2 Instance
 ![EC2](screenshots/ec2-instance.png)
 
 Application on EC2
-![LMS on EC2](screenshots/ec2-lms.png)
+![LMS on EC2](screenshots/ec2-instance.png)
 
 AWS Services:
 
 S3 Bucket
-![S3 Bucket](screenshots/s3-bucket.png)
+![S3 Bucket](screenshots/aws%20s3%20ls.png)
 
 Lambda Function
-![Lambda](screenshots/lambda.png)
+![Lambda](screenshots/lamda-code-deployed.png)
 
 CloudWatch Logs
-![CloudWatch](screenshots/cloudwatch.png)
+![CloudWatch](screenshots/logstream.png)
 
 
 ## Future Enhancements
