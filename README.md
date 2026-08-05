@@ -357,7 +357,7 @@ File Storage:
 Monitoring:
 - CloudWatch logging integration
 - Application performance metrics
-- Error tracking and alerti
+- Error tracking and alerting
 
 
 ## Screenshots
@@ -368,13 +368,13 @@ Login Page
 ![Login Page](screenshots/project2%20-lms%20running.png)
 
 User Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/dashboard-pic.png)
 
 Course Management
-![Courses](screenshots/courses.png)
+![Courses](screenshots/courses-management.png)
 
 Add Course Form
-![Add Course](screenshots/add-course.png)
+![Add Course](screenshots/add-course-pic.png)
 
 Docker Implementation:
 
